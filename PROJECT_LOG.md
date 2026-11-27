@@ -13,7 +13,7 @@
 
 | ID | Activity | Status | Evidence / Output |
 |---|---|---|---|
-| ACT-001 | Define project scope | Not Started | |
+| ACT-001 | Define project scope | Completed | 01-Project-Documentation/Project-Scope.md |
 | ACT-002 | Understand organizational environment and assets | Not Started | |
 | ACT-003 | Identify risk scenarios | Not Started | |
 | ACT-004 | Investigate existing security controls | Not Started | |
@@ -29,16 +29,17 @@
 
 ## Activity Record Template
 
-For each completed activity, record:
 
-- **Activity ID:**
-- **Date:**
-- **Objective:**
-- **Work performed:**
-- **Decisions and findings:**
-- **Evidence / Output:**
-- **Automation learning:**
-- **Git commit:**
+### ACT-001 — Define Project Scope
+
+- **Activity ID:** ACT-001
+- **Date:** 2026-11-27
+- **Objective:** Establish the purpose, boundaries and objectives of the information security risk assessment.
+- **Work performed:** Created the project scope for the fictional healthcare organization, LankaCare Health Services. Defined the assessment purpose, objectives, included areas, exclusions and methodology.
+- **Decisions and findings:** The assessment will focus on patient information, access management, data protection, secure transmission, backup and recovery. Real patient data and production security testing are excluded.
+- **Evidence / Output:** `01-Project-Documentation/Project-Scope.md`
+- **Automation learning:** Scope definition can be standardized using templates. AI can help draft scope documentation, but the analyst must validate its accuracy.
+- **Git commit:** Add the commit hash after committing the activity.
 
 ## Progress Notes
 
