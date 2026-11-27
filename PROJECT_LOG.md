@@ -14,7 +14,7 @@
 | ID | Activity | Status | Evidence / Output |
 |---|---|---|---|
 | ACT-001 | Define project scope | Completed | 01-Project-Documentation/Project-Scope.md |
-| ACT-002 | Understand organizational environment and assets | Not Started | |
+| ACT-002 | Understand organizational environment and assets | Completed | 02_Asset_Management/Asset-Inventory.xlsx — Initial inventory of six assets with categories, descriptions, information handled, ownership placeholders and preliminary CIA ratings. |
 | ACT-003 | Identify risk scenarios | Not Started | |
 | ACT-004 | Investigate existing security controls | Not Started | |
 | ACT-005 | Validate identified risks and supporting information | Not Started | |
@@ -40,6 +40,28 @@
 - **Evidence / Output:** `01-Project-Documentation/Project-Scope.md`
 - **Automation learning:** Scope definition can be standardized using templates. AI can help draft scope documentation, but the analyst must validate its accuracy.
 - **Git commit:** 593929159d6b9939cf044866547f2471f4177296
+
+
+## ACT-002 – Understand Organizational Environment and Assets
+
+- **Activity ID:** ACT-002
+- **Date:** 27 November 2026
+- **Objective:** Understand the fictional LankaCare Health Services environment and identify its important information and technology assets.
+- **Work performed:**
+  - Identified six initial organizational assets.
+  - Classified assets into appropriate categories.
+  - Documented asset descriptions and information handled.
+  - Added asset owner placeholders where ownership was not yet established.
+  - Created preliminary Confidentiality, Integrity and Availability (CIA) ratings.
+  - Configured Excel dropdown lists for asset categories and CIA ratings.
+  - Used Excel Table functionality and formulas to support asset management.
+- **Decisions and findings:**
+  - Identified six initial assets: Patient Records, Patient Database, Hospital Management System, Employee User Accounts, Backup Data and Network Infrastructure.
+  - Assigned preliminary CIA ratings based on assumed healthcare business impacts.
+  - Actual asset owners and organizational details remain to be confirmed within the fictional scenario.
+- **Evidence / Output:** `02_Asset_Management/Asset-Inventory.xlsx`
+- **Automation learning:** Practised Excel Tables, Data Validation dropdown lists and formula-based Asset ID generation.
+- **Git commit:** 
 
 ## Progress Notes
 
