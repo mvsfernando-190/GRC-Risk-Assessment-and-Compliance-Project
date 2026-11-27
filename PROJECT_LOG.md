@@ -39,7 +39,7 @@
 - **Decisions and findings:** The assessment will focus on patient information, access management, data protection, secure transmission, backup and recovery. Real patient data and production security testing are excluded.
 - **Evidence / Output:** `01-Project-Documentation/Project-Scope.md`
 - **Automation learning:** Scope definition can be standardized using templates. AI can help draft scope documentation, but the analyst must validate its accuracy.
-- **Git commit:** Add the commit hash after committing the activity.
+- **Git commit:** 593929159d6b9939cf044866547f2471f4177296
 
 ## Progress Notes
 
