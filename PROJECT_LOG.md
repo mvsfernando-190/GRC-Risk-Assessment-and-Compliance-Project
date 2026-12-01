@@ -1,70 +1,37 @@
 # Project Activity Log
 
-## Project Information
+## 1. Project Information
 
 | Field | Details |
 |---|---|
 | Project | GRC Risk Assessment and Compliance Project |
+| Organization | LankaCare Health Services (Fictional Healthcare Organization) |
 | Approach | Manual First – Automation Learning |
-| Organization | Fictional Healthcare Organization |
-| Status | In Progress |
+| Project Status | In Progress |
 
-## Activity Tracker
+## 2. Activity Tracker and Activity Records
 
-| ID | Activity | Status | Evidence / Output |
-|---|---|---|---|
-| ACT-001 | Define project scope | Completed | 01-Project-Documentation/Project-Scope.md |
-| ACT-002 | Understand organizational environment and assets | Completed | 02_Asset_Management/Asset-Inventory.xlsx — Initial inventory of six assets with categories, descriptions, information handled, ownership placeholders and preliminary CIA ratings. |
-| ACT-003 | Identify risk scenarios | Not Started | |
-| ACT-004 | Investigate existing security controls | Not Started | |
-| ACT-005 | Validate identified risks and supporting information | Not Started | |
-| ACT-006 | Establish risk assessment criteria | Not Started | |
-| ACT-007 | Assess inherent risk | Not Started | |
-| ACT-008 | Assess residual risk | Not Started | |
-| ACT-009 | Determine risk treatment options | Not Started | |
-| ACT-010 | Develop and maintain the risk register | Not Started | |
-| ACT-011 | Maintain audit trail and evidence | Not Started | |
-| ACT-012 | Develop Power BI risk dashboard | Not Started | |
-| ACT-013 | Review and validate project results | Not Started | |
+| ID | Activity | Date | Status | Objective | Work Performed | Decisions and Findings | Evidence / Output | Automation Learning | Git Commit |
+|---|---|---|---|---|---|---|---|---|---|
+| ACT-001 | Define project scope | 2026-11-27 | Completed | Establish the purpose, boundaries and objectives of the information security risk assessment. | Created the project scope for the fictional healthcare organization, LankaCare Health Services. Defined the assessment purpose, objectives, included areas, exclusions and methodology. | The assessment will focus on patient information, access management, data protection, secure transmission, backup and recovery. Real patient data and production security testing are excluded. | `01-Project-Documentation/Project-Scope.md` | Scope definition can be standardized using templates. AI can assist with drafting, but the analyst must validate its accuracy. | `593929159d6b9939cf044866547f2471f4177296` |
+| ACT-002 | Understand organizational environment and assets | 2026-11-27 | Completed | Understand the fictional LankaCare environment and identify its important information and technology assets. | Identified six initial assets; classified assets into categories; documented descriptions and information handled; added asset owner placeholders; assigned preliminary CIA ratings; configured Excel dropdown lists and formula-based Asset IDs. | Identified Patient Records, Patient Database, Hospital Management System, Employee User Accounts, Backup Data and Network Infrastructure. CIA ratings are preliminary and based on assumed healthcare business impacts. Actual asset owners and organizational details remain to be established within the fictional scenario. | `02_Asset_Management/Asset-Inventory.xlsx` | Practised Excel Tables, Data Validation dropdown lists and formula-based Asset ID generation. | dcbb7ceb25deb99097f5685c4bce4d9f432f79fa |
+| ACT-003 | Identify risk scenarios | 2026-12-01 | Completed | Identify potential risk scenarios affecting LankaCare's important assets by examining threats, vulnerabilities and potential impacts. | Created an Excel Risk Scenario Register; identified two initial scenarios involving unauthorised access to patient records and ransomware affecting backup data; documented the related assets, threats, vulnerabilities, scenarios and potential impacts. | Identified the relationship between assets, threats, vulnerabilities, risk scenarios and potential impacts. Both scenarios are preliminary and require further validation and formal risk assessment. | `03-Risk-Management/Risk-Scenario-Register.xlsx.xlsx` and `03-Risk-Management/ACT-003-Risk-Scenario-Identification.md` | Practised Excel Tables, automatic Scenario ID generation and Data Validation for assessment status. AI-assisted suggestions were reviewed as part of the identification process. | `16951e39271c0f416451a75ce1bc002cfdc81cc3` |
+| ACT-004 | Investigate existing security controls | Not started | Not Started | | | | | | |
+| ACT-005 | Validate identified risks and supporting information | Not started | Not Started | | | | | | |
+| ACT-006 | Establish risk assessment criteria | Not started | Not Started | | | | | | |
+| ACT-007 | Assess inherent risk | Not started | Not Started | | | | | | |
+| ACT-008 | Assess residual risk | Not started | Not Started | | | | | | |
+| ACT-009 | Determine risk treatment options | Not started | Not Started | | | | | | |
+| ACT-010 | Develop and maintain the risk register | Not started | Not Started | | | | | | |
+| ACT-011 | Maintain audit trail and evidence | Not started | Not Started | | | | | | |
+| ACT-012 | Develop Power BI risk dashboard | Not started | Not Started | | | | | | |
+| ACT-013 | Review and validate project results | Not started | Not Started | | | | | | |
 
-## Activity Record Template
+## 3. Progress Notes
 
-
-### ACT-001 — Define Project Scope
-
-- **Activity ID:** ACT-001
-- **Date:** 2026-11-27
-- **Objective:** Establish the purpose, boundaries and objectives of the information security risk assessment.
-- **Work performed:** Created the project scope for the fictional healthcare organization, LankaCare Health Services. Defined the assessment purpose, objectives, included areas, exclusions and methodology.
-- **Decisions and findings:** The assessment will focus on patient information, access management, data protection, secure transmission, backup and recovery. Real patient data and production security testing are excluded.
-- **Evidence / Output:** `01-Project-Documentation/Project-Scope.md`
-- **Automation learning:** Scope definition can be standardized using templates. AI can help draft scope documentation, but the analyst must validate its accuracy.
-- **Git commit:** 593929159d6b9939cf044866547f2471f4177296
-
-
-## ACT-002 – Understand Organizational Environment and Assets
-
-- **Activity ID:** ACT-002
-- **Date:** 27 November 2026
-- **Objective:** Understand the fictional LankaCare Health Services environment and identify its important information and technology assets.
-- **Work performed:**
-  - Identified six initial organizational assets.
-  - Classified assets into appropriate categories.
-  - Documented asset descriptions and information handled.
-  - Added asset owner placeholders where ownership was not yet established.
-  - Created preliminary Confidentiality, Integrity and Availability (CIA) ratings.
-  - Configured Excel dropdown lists for asset categories and CIA ratings.
-  - Used Excel Table functionality and formulas to support asset management.
-- **Decisions and findings:**
-  - Identified six initial assets: Patient Records, Patient Database, Hospital Management System, Employee User Accounts, Backup Data and Network Infrastructure.
-  - Assigned preliminary CIA ratings based on assumed healthcare business impacts.
-  - Actual asset owners and organizational details remain to be confirmed within the fictional scenario.
-- **Evidence / Output:** `02_Asset_Management/Asset-Inventory.xlsx`
-- **Automation learning:** Practised Excel Tables, Data Validation dropdown lists and formula-based Asset ID generation.
-- **Git commit:** 
-
-## Progress Notes
-
-Activities will be marked as completed only after the practical work has been performed and the relevant outputs have been documented.
-
-AI-generated suggestions will be distinguished from analyst-validated findings.
+- Activities should only be marked as completed after the practical work has been performed and the relevant outputs documented.
+- Evidence and deliverables should be maintained in their respective project folders.
+- Git commit references should be recorded when the relevant changes have been committed.
+- AI-generated suggestions must be distinguished from analyst-validated findings.
+- Initial assessments and assumptions must be reviewed as additional information becomes available.
+- Activity records should be updated as the project progresses.
