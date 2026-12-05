@@ -1,0 +1,45 @@
+# ACT-011 – Audit Trail and Evidence Management
+
+**Date:** 2026-12-05  
+**Status:** Completed – Documentation and Register Setup
+
+## 1. Objective
+
+Establish an audit trail and evidence register to maintain traceability between project activities, identified risks, security controls, evidence records and risk treatment decisions.
+
+## 2. Activities Performed
+
+- Created an Audit Trail register to record significant GRC activities and decisions.
+- Recorded activity references, related risks, assets and controls.
+- Created an Evidence Register containing six simulated evidence records (SIM-EVD-001 to SIM-EVD-006).
+- Linked evidence records to the existing ControlEvidence table using Excel XLOOKUP.
+- Connected evidence references to the Control Annex A Mapping table.
+- Introduced previous-value and new-value fields to document changes to existing records.
+- Recorded an evidence-reference update as AUD-007.
+
+## 3. Evidence Management
+
+Six simulated evidence records were documented for CTRL-001 to CTRL-006.
+
+All evidence is labelled **Simulated – Not Independently Verified**. These records demonstrate evidence-management practices and do not represent actual evidence collected from a healthcare organization.
+
+## 4. Traceability
+
+The project now maintains relationships between:
+
+- GRC activities and audit trail records.
+- Risks and related security controls.
+- Internal controls and ISO/IEC 27001:2022 Annex A controls.
+- Security controls and their evidence references.
+- Risk treatment decisions and supporting records.
+
+## 5. Limitations
+
+- Evidence records are simulated.
+- No independent verification or actual organizational audit was performed.
+- Evidence effectiveness and control implementation require further validation.
+- Risk treatment implementation and risk-owner approval remain pending.
+
+## 6. Outcome
+
+An audit trail and evidence-management structure has been established within the LankaCare GRC project. The registers improve traceability, support review of project decisions and provide a foundation for future audit activities.
