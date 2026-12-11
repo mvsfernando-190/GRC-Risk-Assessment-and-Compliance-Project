@@ -101,7 +101,37 @@ The project is organised around the following activities:
 
 ---
 
-## 6. Power BI Dashboard
+## 6. Project Resources & Excel Workbooks
+
+The project documentation and Excel workbooks are organised within the repository.
+
+### Project Documentation
+
+- [Project Scope](01-Project-Documentation/Project-Scope.md)
+- [Project Activity Log](PROJECT_LOG.md)
+
+### Excel Workbooks
+
+| Workbook | Description |
+|---|---|
+| [Asset Inventory](02_Asset_Management/Asset-Inventory.xlsx) | Organisational asset inventory and ownership records |
+| [Risk Scenario Register](03-Risk-Management/Risk-Scenario-Register.xlsx) | Identified information security risk scenarios |
+| [Control Assessment](04-Control-Assessment/Control-Assessment.xlsx) | Security control assessments and evidence documentation |
+| [LankaCare GRC Master Register](08-GRC-Registers/LankaCare-GRC-Master-Register.xlsx) | Consolidated GRC registers, risk assessments, treatment plans, ISO mappings and audit trail |
+
+### Assessment and Activity Records
+
+- [Risk Scenario Validation](03-Risk-Management/ACT-005-Risk-Scenario-Validation.md)
+- [Risk Assessment Criteria](05-Risk-Assessment/ACT-006-Risk-Assessment-Criteria.md)
+- [Initial Risk Assessment](05-Risk-Assessment/ACT-007-Initial-Risk-Assessment.md)
+- [Residual Risk Assessment](05-Risk-Assessment/ACT-008-Residual-Risk-Assessment.md)
+- [Risk Treatment Plan](06-Risk-Treatment/ACT-009-Risk-Treatment-Plan.md)
+- [Risk Register Maintenance](03-Risk-Management/ACT-010-Risk-Register-Maintenance.md)
+- [Audit Trail and Evidence Management](07-Audit-Trail/ACT-011-Audit-Trail-and-Evidence-Management.md)
+
+---
+
+## 7. Power BI Dashboard
 
 The Power BI dashboard provides an interactive overview of the organisation's risk and control environment.
 
@@ -129,9 +159,11 @@ Provides visibility into risk treatment plans and their current statuses.
 
 ![Remediation Analysis](09-PowerBI-Dashboard/screenshots/04-remediation-analysis.png)
 
+**Power BI File:** [LankaCare GRC Dashboard](09-PowerBI-Dashboard/LankaCare-GRC-Dashboard.pbix)
+
 ---
 
-## 7. Key GRC Concepts Practised
+## 8. Key GRC Concepts Practised
 
 - Asset inventory management
 - Risk identification and classification
@@ -147,7 +179,7 @@ Provides visibility into risk treatment plans and their current statuses.
 
 ---
 
-## 8. Important Project Limitations
+## 9. Important Project Limitations
 
 LankaCare Health Services is a fictional organisation created for educational purposes.
 
@@ -157,7 +189,7 @@ Evidence records must be interpreted according to their documented status, such 
 
 ---
 
-## 9. Learning Outcomes
+## 10. Learning Outcomes
 
 Through this project, I am developing practical experience in:
 
@@ -171,7 +203,7 @@ Through this project, I am developing practical experience in:
 
 ---
 
-## 10. Future Improvements
+## 11. Future Improvements
 
 - Expand the control assessment and evidence documentation.
 - Practise evaluating real-world audit evidence.
